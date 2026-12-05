@@ -20,6 +20,10 @@
   - 不設 `core.hooksPath`：全域 hook 會吃掉各 repo 自己的 hook
   - 新 worktree 要帶 `.env` 時手動跑 `~/bin/worktree-sync-env.sh`
 
+- mise
+  - 設定檔：`~/.config/mise/config.toml`，只管工具版本，不匯出環境變數
+  - `~/.env` 只放 `op://` 引用，不放明文；不會進到 shell 環境，只有 `oprun` 會讀取並換成實際值
+
 - herdr
   - 設定檔：`~/.config/herdr/config.toml`
 
