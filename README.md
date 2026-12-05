@@ -11,6 +11,7 @@
   - 主設定檔：`~/.config/fish/config.fish`
   - Pi profiles：`~/.config/fish/functions/{picoding,piflare,pisurvey,piuse}.fish`
   - zoxide 選取：`~/.config/fish/functions/zoxide_fzf.fish`
+  - 1Password：`~/.config/fish/functions/oprun.fish`，`oprun <指令>` 以 `op run` 解析 `~/.env` 的 `op://` 引用後再執行
   - 不含備份檔、歷史紀錄、`fish_variables` 與自動產生的 completions。
 
 - git
