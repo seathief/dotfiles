@@ -1,0 +1,17 @@
+# Starship prompt configuration.
+
+[hostname]
+ssh_only = false
+trim_at = "."
+format = "[$hostname]($style) "
+
+[shell]
+disabled = false
+fish_indicator = "fish"
+zsh_indicator = "zsh"
+bash_indicator = "bash"
+format = "[$indicator]($style) "
+
+[time]
+disabled = false
+time_format = "%Y-%m-%d %H:%M:%S"
