@@ -18,6 +18,7 @@ if test -f $HOME/.orbstack/shell/init2.fish
     source $HOME/.orbstack/shell/init2.fish
 end
 
+set -gx HOMEBREW_NO_ASK 1
 set -gx PNPM_HOME $HOME/Library/pnpm
 # Let the selected Go installation determine GOROOT (including mise versions).
 set -e GOROOT
