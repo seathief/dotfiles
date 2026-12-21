@@ -2,6 +2,11 @@
 # PATH additions and the GNU toolchain live in conf.d/10-from-zsh-env.fish;
 # interactive aliases and tool hooks live in conf.d/50-from-zsh-interactive.fish.
 
+# Forward Pi /copy to the Rex client via OSC 52.
+if set -q REX_BLOCK
+    set -gx PI_CLIPBOARD_OSC52 1
+end
+
 # Match the zsh toolchain precedence without accumulating duplicate PATH entries.
 fish_add_path --path \
     /opt/homebrew/share/google-cloud-sdk/bin \

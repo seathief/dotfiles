@@ -7,7 +7,6 @@ alias gawk awk
 alias touch gtouch
 alias du 'ncdu --color dark -rr -x --exclude .git --exclude node_modules'
 alias j 'zoxide jump'
-alias claude-mem 'bun "/Users/seathief/.claude/plugins/marketplaces/thedotmack/plugin/scripts/worker-service.cjs"'
 
 # tool hooks
 command -q mise; and mise activate fish | source
