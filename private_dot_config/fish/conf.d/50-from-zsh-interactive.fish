@@ -3,11 +3,6 @@ status is-interactive; or return
 
 # aliases
 alias vim nvim
-alias ls 'eza --grid --color auto --icons --sort=type'
-alias ll 'eza --long --color always --icons --sort=type'
-alias la 'eza --grid --all --color auto --icons --sort=type'
-alias lla 'eza --long --all --color auto --icons --sort=type'
-alias lr 'eza -lR'
 alias gawk awk
 alias touch gtouch
 alias du 'ncdu --color dark -rr -x --exclude .git --exclude node_modules'
