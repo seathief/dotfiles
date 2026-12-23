@@ -24,7 +24,10 @@
   - 新 worktree 要帶 `.env` 時手動跑 `~/bin/worktree-sync-env.sh`
 
 - mise
-  - 設定檔：`~/.config/mise/config.toml`，只設定工具版本，不自動載入 `~/.env`
+  - 設定檔：`~/.config/mise/config.toml`，設定工具版本與安裝冷卻期，不自動載入 `~/.env`
+  - 全域 npm 工具寫成 `"npm:<套件>" = "latest"`，不用 `npm install -g`；`mise upgrade` 升級，只裝發佈滿 3 天的版本
+  - `~/.tool-versions`：go 與 yarn 的版本；兩個檔案都有的工具（如 node）以 `config.toml` 為準
+  - 套用後執行 `mise install` 安裝工具
   - `~/.env` 中的 1Password 憑證使用 `op://` 引用，不放明文
 
 - herdr
