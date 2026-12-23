@@ -3,7 +3,7 @@
 - don't use emoji in git commit message
 
 ## Shell Tools Usage Guidelines
-⚠️ **IMPORTANT**: Use the following specialized tools instead of traditional Unix commands: (Install if missing)
+Use these tools instead of the traditional Unix commands. Install one if it is missing.
 | Task Type | Must Use | Do Not Use |
 |-----------|----------|------------|
 | Find Files | `fd` | `find`, `ls -R` |
